@@ -93,18 +93,14 @@
 
 <br><br>
 
-<img align="center" src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge" alt="artificial-intelligence"/>
 
-<img align="center" src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="machine-learning"/>
-
-<img align="center" src="https://img.shields.io/badge/Neural_Networks-7B1FA2?style=for-the-badge" alt="neural-networks"/>
-
-<img align="center" src="https://img.shields.io/badge/AI_Agents-00897B?style=for-the-badge" alt="ai-agents"/>
-
-<img align="center" src="https://img.shields.io/badge/RAG-0277BD?style=for-the-badge" alt="rag"/>
-
-<img align="center" src="https://img.shields.io/badge/LLMs-1565C0?style=for-the-badge" alt="llms"/>
-
-<img align="center" src="https://img.shields.io/badge/Prompt_Engineering-673AB7?style=for-the-badge" alt="prompt-engineering"/>
-
-<img align="center" src="https://img.shields.io/badge/MLOps-37474F?style=for-the-badge" alt="mlops"/>
+<p align="left">
+  <img align="center" src="https://img.shields.io/badge/Artificial_Intelligence-7C4DFF?style=for-the-badge" alt="artificial-intelligence"/>
+  <img align="center" src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="machine-learning"/>
+  <img align="center" src="https://img.shields.io/badge/Neural_Networks-AB47BC?style=for-the-badge" alt="neural-networks"/>
+  <img align="center" src="https://img.shields.io/badge/AI_Agents-00897B?style=for-the-badge" alt="ai-agents"/>
+  <img align="center" src="https://img.shields.io/badge/RAG-039BE5?style=for-the-badge" alt="rag"/>
+  <img align="center" src="https://img.shields.io/badge/LLMs-1565C0?style=for-the-badge" alt="llms"/>
+  <img align="center" src="https://img.shields.io/badge/Prompt_Engineering-D81B60?style=for-the-badge" alt="prompt-engineering"/>
+  <img align="center" src="https://img.shields.io/badge/MLOps-43A047?style=for-the-badge" alt="mlops"/>
+</p>
