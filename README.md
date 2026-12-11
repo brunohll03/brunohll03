@@ -1,3 +1,4 @@
+
 # Olá, Sou Bruno Lima | Analista de QA
 
 <a href="https://www.linkedin.com/in/bruno-lima-420154112/" target="_blank">
@@ -11,12 +12,12 @@
 - Vivência em análise de requisitos, planejamento, estratégia e documentação de testes
 - Experiência na elaboração de cenários, casos de teste, evidências e acompanhamento de defeitos
 - Conhecimento em estimativas, relatórios de testes e processos de QA/QC em ambientes ágeis
+- Conhecimentos em Inteligência Artificial, Machine Learning, Redes Neurais, Agentes de IA, RAG, LLMs, Engenharia de Prompt e MLOps
 - Certificado pela ISTQB - CTFL
-- Graduado em Ciência da Computação
+- Graduado em Análise e Desenvolvimento de Sistemas
 - Um fato sobre mim: já morei em Portugal 🇵🇹
 
 # Linguagens e Ferramentas
-
 
 <a href="https://www.python.org/" target="_blank">
   <img align="center" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" alt="python"/>
@@ -90,3 +91,20 @@
   <img align="center" src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="vs-code"/>
 </a>
 
+<br><br>
+
+<img align="center" src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge" alt="artificial-intelligence"/>
+
+<img align="center" src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="machine-learning"/>
+
+<img align="center" src="https://img.shields.io/badge/Neural_Networks-7B1FA2?style=for-the-badge" alt="neural-networks"/>
+
+<img align="center" src="https://img.shields.io/badge/AI_Agents-00897B?style=for-the-badge" alt="ai-agents"/>
+
+<img align="center" src="https://img.shields.io/badge/RAG-0277BD?style=for-the-badge" alt="rag"/>
+
+<img align="center" src="https://img.shields.io/badge/LLMs-1565C0?style=for-the-badge" alt="llms"/>
+
+<img align="center" src="https://img.shields.io/badge/Prompt_Engineering-673AB7?style=for-the-badge" alt="prompt-engineering"/>
+
+<img align="center" src="https://img.shields.io/badge/MLOps-37474F?style=for-the-badge" alt="mlops"/>
